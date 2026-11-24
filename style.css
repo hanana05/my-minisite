@@ -1,0 +1,140 @@
+```css
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+/* ヘッダー */
+header {
+    height: 16vh;
+    min-height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #174d2a;
+    color: white;
+    border-bottom: 8px solid #b7d94c;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 42px;
+    letter-spacing: 3px;
+}
+
+/* メイン */
+main {
+    width: 1000px;
+    max-width: 90%;
+    margin: 25px auto;
+}
+
+/* 各セクション */
+section {
+    padding: 20px;
+    background-color: #ffffff;
+    border: 4px solid #b7d94c;
+    border-radius: 14px;
+    box-shadow: 0 4px 0 #174d2a;
+}
+
+/* プロフィール */
+.profile {
+    margin-bottom: 20px;
+}
+
+/* メイン全体 */
+main {
+    width: 1000px;
+    max-width: 90%;
+    margin: 25px auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* プロフィールは3列全部を使う */
+.profile {
+    grid-column: 1 / 4;
+    margin-bottom: 0;
+}
+
+/* 好きなこと・好きな食べ物・好きな動物 */
+main > section:not(.profile) {
+    width: auto;
+    min-height: 210px;
+    margin: 0;
+}
+
+/* 見出し */
+h2 {
+    margin: 0 0 15px 0;
+    padding: 8px 12px;
+    color: white;
+    background-color: #174d2a;
+    border-left: 8px solid #f2c94c;
+    border-radius: 5px;
+    font-size: 21px;
+}
+
+/* プロフィール情報 */
+.profile-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.profile-info div {
+    padding: 12px;
+    background-color: #eff8cf;
+    border-left: 6px solid #b7d94c;
+    border-radius: 8px;
+}
+
+.profile-info p {
+    margin: 5px 0;
+}
+
+.profile-info strong {
+    color: #174d2a;
+}
+
+/* リスト */
+ul {
+    margin: 10px 0;
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+    color: #174d2a;
+    font-weight: bold;
+}
+
+li::marker {
+    color: #f2c94c;
+}
+
+/* フッター */
+footer {
+    height: 12vh;
+    min-height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #174d2a;
+    color: white;
+}
+
+footer p {
+    margin: 0;
+}
+```
+
